@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CS Infotech Institute</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <h1>CS Infotech Institute</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#courses">Courses</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h2>Become a Full Stack Developer 🚀</h2>
+    <p>Learn HTML, CSS, JavaScript, React, Node.js, ASP.NET Core & more with industry experts.</p>
+    <button onclick="enrollNow()">Enroll Now</button>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      CS Infotech Institute is dedicated to providing high-quality IT training. 
+      Our mission is to help students build strong skills and land their dream jobs in the tech industry.
+    </p>
+  </section>
+
+  <!-- Courses Section -->
+  <section id="courses">
+    <h2>Our Courses</h2>
+    <div class="course-card">
+      <h3>Full Stack Development</h3>
+      <p>Master frontend and backend with modern frameworks.</p>
+    </div>
+    <div class="course-card">
+      <h3>Frontend Development</h3>
+      <p>HTML, CSS, JavaScript, React, and UI/UX design.</p>
+    </div>
+    <div class="course-card">
+      <h3>Backend Development</h3>
+      <p>ASP.NET Core, Node.js, REST APIs, and databases.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form onsubmit="submitForm(event)">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p id="form-response"></p>
+  </section>
+
+  <footer>
+    <p>© 2025 CS Infotech Institute | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
